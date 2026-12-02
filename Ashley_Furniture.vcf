@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Ashley Furniture
+ORG:Ashley Furniture
+TEL;TYPE=WORK,CELL:+23052731001
+EMAIL;TYPE=WORK,INTERNET:info@ashley.mu
+item1.URL:https://www.facebook.com/share/18t4TCQeGT/
+item1.X-ABLabel:Facebook
+item2.URL:https://www.instagram.com/ashley.mauritius/
+item2.X-ABLabel:Instagram
+item3.URL:https://www.tiktok.com/@ashleymauritius
+item3.X-ABLabel:TikTok
+END:VCARD
